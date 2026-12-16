@@ -1,5 +1,4 @@
 <template>
-  <Connexion/>
 </template>
 
 <script lang="ts" setup>
